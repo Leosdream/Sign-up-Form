@@ -6,6 +6,7 @@ body {
     display: flex;
     margin: 0;
     padding: 0;
+    background-color: #f3f6f8;
 }
 .container-logo{
     background-image: url(./photo-1585202900225-6d3ac20a6962.avif);
@@ -44,7 +45,8 @@ body {
 }
 
 .container{
-    margin: 2em 5em 2em 2em;
+    /*padding: 2em 5em 2em 2em; */
+    margin: 2em 0 2em 0;
 
 }
 
@@ -52,5 +54,40 @@ body {
     font-size: 25px;
     font-weight: 550;
     margin-right: 10em;
+    margin-left: 32px;
+}
+.form-header{
+    background-color: white;
+    padding: 1px 5em 2em 2em;
+    box-shadow: 10px 5px 5px rgba(85, 85, 85, 0.155);
+    margin-top: 3em;
+}
+
+.form{
+    display: flex;
+   flex-wrap: wrap;
+   margin-right: 200px;
+   color: rgb(91, 91, 91)
+}
+.form input{
+    width: 80%;
+    padding: 4px 11px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.item{
+    width: 40%;
+    padding: 1em;
+}
+
+.item label{
+  display:block;
+  font-size: 12px;
+}
+
+p{
+    padding-left: 16px;
+    font-size: 24px;
+    margin-bottom: 0;
 }
 
