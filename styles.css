@@ -46,7 +46,6 @@ body {
 
 .container{
     margin: 4em 0 2em 0;
-
 }
 
 .top-text{
@@ -101,7 +100,7 @@ p{
     font-size: large;
     border-radius: 6px;
     border: 0px;
-    box-shadow: 1px 3px 3px rgba(85, 85, 85, 0.155);
+    box-shadow: 1px 3px px rgba(85, 85, 85, 0.155);
     margin: 2em;
 }
 
